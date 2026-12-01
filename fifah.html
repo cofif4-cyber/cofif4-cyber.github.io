@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slide Biodata Khofifah Annisa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg,#ffe1ed,#fff0f5,#f9dce9);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: #a65379;
+}
+
+.slideshow {
+    width: 90%;
+    max-width: 850px;
+    height: 540px;
+    position: relative;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px #e7a8c5;
+    overflow: hidden;
+    border: 5px solid white;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity .7s ease, transform .7s ease;
+    pointer-events: none;
+    background: linear-gradient(145deg,#fff8fb,#ffe9f2);
+}
+
+.slide.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+.slide h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 43px;
+    color: #df80a7;
+    margin-bottom: 15px;
+}
+
+.slide h2 {
+    font-size: 28px;
+    color: #d46f9b;
+    margin-bottom: 25px;
+}
+
+.slide p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.icon {
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.biodata {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    max-width: 650px;
+}
+
+.info {
+    background: #ffe3ef;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #f7c6da;
+    font-size: 14px;
+    text-align: left;
+}
+
+.info b {
+    display: block;
+    color: #cf6d98;
+    margin-bottom: 5px;
+}
+
+.info span {
+    overflow-wrap: anywhere;
+}
+
+.decor {
+    position: absolute;
+    font-size: 30px;
+    animation: floating 3s infinite ease-in-out;
+}
+
+.d1 {top: 20px;left: 25px;}
+.d2 {top: 25px;right: 25px;}
+.d3 {bottom: 20px;left: 30px;}
+.d4 {bottom: 20px;right: 30px;}
+
+@keyframes floating {
+    50% {transform: translateY(-12px);}
+}
+
+.navigation {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    z-index: 10;
+}
+
+button {
+    background: #e98bb2;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover {
+    background: #cf6b98;
+    transform: scale(1.06);
+}
+
+#counter {
+    font-weight: bold;
+    color: #c46d94;
+    font-size: 14px;
+}
+
+.progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 7px;
+    background: #f9d8e6;
+    z-index: 10;
+}
+
+#bar {
+    height: 100%;
+    width: 0%;
+    background: #e68bb1;
+    transition: width .3s;
+}
+
+@media(max-width:600px) {
+    .slideshow {
+        height: 620px;
+        width: 94%;
+    }
+
+    .slide {
+        padding: 25px 18px 75px;
+    }
+
+    .slide h1 {
+        font-size: 30px;
+    }
+
+    .slide h2 {
+        font-size: 22px;
+    }
+
+    .slide p {
+        font-size: 14px;
+    }
+
+    .biodata {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+    .info {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .icon {
+        font-size: 55px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="slideshow">
+
+<div class="progress">
+    <div id="bar"></div>
+</div>
+
+<!-- SLIDE 1 -->
+<section class="slide active">
+    <div class="decor d1">🌸</div>
+    <div class="decor d2">🎀</div>
+    <div class="decor d3">💗</div>
+    <div class="decor d4">🦋</div>
+
+    <div class="icon">🎀</div>
+    <h1>Khofifah Annisa</h1>
+    <h2>My Personal Biodata</h2>
+    <p>Welcome to My Little World ♡</p>
+    <p>✨ Siswi XII RPL B ✨</p>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+    <div class="icon">🌷</div>
+    <h2>Perkenalan Diri</h2>
+    <p>
+        Assalamu'alaikum Wr. Wb. 💗
+        <br><br>
+        Halo semuanya! Perkenalkan,
+        nama saya <b>Khofifah Annisa</b>.
+        Saya adalah seorang siswi kelas XII RPL B
+        di SMK N SPP ASAHAN.
+        <br><br>
+        Senang bisa memperkenalkan diri
+        melalui website sederhana ini.
+        🌸
+    </p>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+    <div class="icon">💝</div>
+    <h2>Biodata Diri</h2>
+
+    <div class="biodata">
+        <div class="info"><b>Nama</b><span>Khofifah Annisa</span></div>
+        <div class="info"><b>Kelas</b><span>XII RPL B</span></div>
+        <div class="info"><b>Jenis Kelamin</b><span>Perempuan</span></div>
+        <div class="info"><b>Tempat, Tanggal Lahir</b><span>Kisaran, 21 Mei 2009</span></div>
+        <div class="info"><b>Usia</b><span>17 Tahun</span></div>
+        <div class="info"><b>Agama</b><span>Islam</span></div>
+        <div class="info"><b>Sekolah</b><span>SMK N SPP ASAHAN</span></div>
+        <div class="info"><b>Alamat</b><span>Kisaran Timur, Asahan</span></div>
+    </div>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+    <div class="icon">🏫</div>
+    <h2>Pendidikan Saya</h2>
+    <p>
+        🎓 Sekolah:
+        <br>
+        <b>SMK N SPP ASAHAN</b>
+        <br><br>
+        📚 Kelas:
+        <br>
+        <b>XII RPL B</b>
+        <br><br>
+        Terus belajar dan berkembang
+        untuk meraih masa depan yang cerah! ✨
+    </p>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+    <div class="icon">💄</div>
+    <h2>Hobi & Cita-Cita</h2>
+    <p>
+        💗 Hobi Saya
+        <br>
+        <b>Make Up</b>
+        <br><br>
+        🏦 Cita-Cita Saya
+        <br>
+        <b>Pegawai Bank</b>
+        <br><br>
+        Saya ingin terus mengembangkan
+        kemampuan dan mewujudkan impian saya.
+        🌸
+    </p>
+</section>
+
+<!-- SLIDE 6 -->
+<section class="slide">
+    <div class="icon">🦋</div>
+    <h1>Thank You!</h1>
+    <h2>Terima Kasih 💗</h2>
+    <p>
+        "Jangan pernah berhenti bermimpi,
+        karena masa depan dimulai dari
+        langkah kecil hari ini."
+        <br><br>
+        Keep Shining & Keep Growing! ✨
+        <br><br>
+        With Love,
+        <br>
+        <b>Khofifah Annisa 🎀</b>
+    </p>
+</section>
+
+<!-- NAVIGATION -->
+<div class="navigation">
+    <button onclick="previousSlide()">❮</button>
+    <span id="counter">1 / 6</span>
+    <button onclick="nextSlide()">❯</button>
+    <button onclick="togglePlay()" id="playBtn">⏸</button>
+</div>
+
+</div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const counter = document.getElementById('counter');
+const bar = document.getElementById('bar');
+const playBtn = document.getElementById('playBtn');
+
+let current = 0;
+let playing = true;
+let timer;
+
+function showSlide(index) {
+    slides[current].classList.remove('active');
+
+    current = (index + slides.length) % slides.length;
+
+    slides[current].classList.add('active');
+
+    counter.textContent =
+        (current + 1) + ' / ' + slides.length;
+
+    bar.style.width =
+        ((current + 1) / slides.length * 100) + '%';
+}
+
+function nextSlide() {
+    showSlide(current + 1);
+}
+
+function previousSlide() {
+    showSlide(current - 1);
+}
+
+function startAuto() {
+    clearInterval(timer);
+    timer = setInterval(() => {
+        if (playing) nextSlide();
+    }, 5000);
+}
+
+function togglePlay() {
+    playing = !playing;
+
+    playBtn.textContent = playing ? '⏸' : '▶';
+
+    if (playing) {
+        startAuto();
+    } else {
+        clearInterval(timer);
+    }
+}
+
+startAuto();
+</script>
+
+</body>
+</html>
